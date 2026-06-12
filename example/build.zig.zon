@@ -1,0 +1,10 @@
+.{
+    .name = .example,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.17.0-dev.813+2153f8143",
+    .paths = .{"src"},
+    .fingerprint = 0x6eec9b9f390ecc81,
+    .dependencies = .{
+        .spirv_reflect = .{ .path = ".." },
+    },
+}
